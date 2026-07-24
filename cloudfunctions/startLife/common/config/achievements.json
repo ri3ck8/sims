@@ -1,0 +1,220 @@
+{
+  "first_million": {
+    "id": "first_million",
+    "category": "wealth",
+    "name": "第一桶金",
+    "conditionType": "attribute",
+    "conditionKey": "wealth",
+    "conditionOperator": "gte",
+    "conditionValue": 1000000,
+    "rewardGold": 100,
+    "hidden": false
+  },
+  "billionaire": {
+    "id": "billionaire",
+    "category": "wealth",
+    "name": "亿万富翁",
+    "conditionType": "attribute",
+    "conditionKey": "wealth",
+    "conditionOperator": "gte",
+    "conditionValue": 100000000,
+    "rewardGold": 300,
+    "hidden": false
+  },
+  "business_giant": {
+    "id": "business_giant",
+    "category": "wealth",
+    "name": "商业巨鳄",
+    "conditionType": "attribute",
+    "conditionKey": "wealth",
+    "conditionOperator": "gte",
+    "conditionValue": 10000000000,
+    "rewardGold": 800,
+    "hidden": false
+  },
+  "wealth_legend": {
+    "id": "wealth_legend",
+    "category": "wealth",
+    "name": "财富传奇",
+    "conditionType": "attribute",
+    "conditionKey": "wealth",
+    "conditionOperator": "gte",
+    "conditionValue": 100000000000,
+    "rewardGold": 1500,
+    "hidden": false
+  },
+  "wealth_peak": {
+    "id": "wealth_peak",
+    "category": "wealth",
+    "name": "财富巅峰",
+    "conditionType": "attribute",
+    "conditionKey": "wealth",
+    "conditionOperator": "gte",
+    "conditionValue": 1000000000000,
+    "rewardGold": 3000,
+    "hidden": false
+  },
+  "minor_fame": {
+    "id": "minor_fame",
+    "category": "fans",
+    "name": "小有名气",
+    "conditionType": "attribute",
+    "conditionKey": "fans",
+    "conditionOperator": "gte",
+    "conditionValue": 100000,
+    "rewardGold": 100,
+    "hidden": false
+  },
+  "top_star": {
+    "id": "top_star",
+    "category": "fans",
+    "name": "顶流明星",
+    "conditionType": "attribute",
+    "conditionKey": "fans",
+    "conditionOperator": "gte",
+    "conditionValue": 10000000,
+    "rewardGold": 300,
+    "hidden": false
+  },
+  "national_idol": {
+    "id": "national_idol",
+    "category": "fans",
+    "name": "全民偶像",
+    "conditionType": "attribute",
+    "conditionKey": "fans",
+    "conditionOperator": "gte",
+    "conditionValue": 100000000,
+    "rewardGold": 800,
+    "hidden": false
+  },
+  "super_influencer": {
+    "id": "super_influencer",
+    "category": "fans",
+    "name": "超级红人",
+    "conditionType": "attribute",
+    "conditionKey": "fans",
+    "conditionOperator": "gte",
+    "conditionValue": 500000000,
+    "rewardGold": 1500,
+    "hidden": false
+  },
+  "traffic_king": {
+    "id": "traffic_king",
+    "category": "fans",
+    "name": "流量之王",
+    "conditionType": "attribute",
+    "conditionKey": "fans",
+    "conditionOperator": "gte",
+    "conditionValue": 1000000000,
+    "rewardGold": 3000,
+    "hidden": false
+  },
+  "grinder": {
+    "id": "grinder",
+    "category": "life",
+    "name": "卷王",
+    "conditionType": "attribute",
+    "conditionKey": "ability",
+    "conditionOperator": "gte",
+    "conditionValue": 100,
+    "rewardGold": 100,
+    "hidden": false
+  },
+  "steel_body": {
+    "id": "steel_body",
+    "category": "life",
+    "name": "钢铁之躯",
+    "conditionType": "attribute",
+    "conditionKey": "healthAlwaysAbove",
+    "conditionOperator": "eq",
+    "conditionValue": true,
+    "rewardGold": 200,
+    "hidden": false
+  },
+  "comeback_life": {
+    "id": "comeback_life",
+    "category": "life",
+    "name": "逆袭人生",
+    "conditionType": "attribute",
+    "conditionKey": "lowWealthMillionaire",
+    "conditionOperator": "eq",
+    "conditionValue": true,
+    "rewardGold": 500,
+    "hidden": false
+  },
+  "lifelong_learner": {
+    "id": "lifelong_learner",
+    "category": "life",
+    "name": "终身学习",
+    "conditionType": "attribute",
+    "conditionKey": "ability",
+    "conditionOperator": "gte",
+    "conditionValue": 300,
+    "rewardGold": 500,
+    "hidden": false
+  },
+  "healthy_life": {
+    "id": "healthy_life",
+    "category": "life",
+    "name": "身强体健",
+    "conditionType": "attribute",
+    "conditionKey": "health",
+    "conditionOperator": "gte",
+    "conditionValue": 150,
+    "rewardGold": 500,
+    "hidden": false
+  },
+  "gambling_god": {
+    "id": "gambling_god",
+    "category": "hidden",
+    "name": "赌神",
+    "conditionType": "attribute",
+    "conditionKey": "investmentSuccessStreakMax",
+    "conditionOperator": "gte",
+    "conditionValue": 5,
+    "rewardGold": 800,
+    "hidden": true
+  },
+  "chive_king": {
+    "id": "chive_king",
+    "category": "hidden",
+    "name": "韭菜王",
+    "conditionType": "attribute",
+    "conditionKey": "investmentFailStreakMax",
+    "conditionOperator": "gte",
+    "conditionValue": 5,
+    "rewardGold": 300,
+    "hidden": true
+  },
+  "overnight_fame": {
+    "id": "overnight_fame",
+    "category": "hidden",
+    "name": "一夜爆红",
+    "conditionType": "attribute",
+    "conditionKey": "singleRoundFansGainMax",
+    "conditionOperator": "gte",
+    "conditionValue": 1000000,
+    "rewardGold": 800,
+    "hidden": true
+  },
+  "work_machine": {
+    "id": "work_machine",
+    "category": "hidden",
+    "name": "打工机器",
+    "conditionType": "specialEvent",
+    "eventId": "work_overtime",
+    "eventResult": "completed",
+    "rewardGold": 300,
+    "hidden": true
+  },
+  "hotspot_master": {
+    "id": "hotspot_master",
+    "category": "hidden",
+    "name": "热点操盘手",
+    "conditionType": "specialEvent",
+    "eventId": "rare_viral",
+    "eventResult": "success",
+    "rewardGold": 800,
+    "hidden": true
+  }
+}

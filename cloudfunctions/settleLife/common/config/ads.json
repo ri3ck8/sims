@@ -1,0 +1,29 @@
+{
+  "refresh_candidates": {
+    "id": "refresh_candidates",
+    "name": "刷新候选事件",
+    "trigger": "roundCandidates",
+    "effectType": "refreshCandidates",
+    "maxPerRun": 3,
+    "value": 1,
+    "description": "每局最多刷新3次，重新生成本回合3个候选事件。"
+  },
+  "revive_health": {
+    "id": "revive_health",
+    "name": "健康归零复活",
+    "trigger": "healthZero",
+    "effectType": "reviveHealth",
+    "maxPerRun": 1,
+    "value": 50,
+    "description": "健康值降到0时观看广告恢复一定健康并继续本局。"
+  },
+  "settlement_double": {
+    "id": "settlement_double",
+    "name": "结算双倍金币",
+    "trigger": "lifeSettlement",
+    "effectType": "settlementGoldMultiplier",
+    "maxPerRun": 1,
+    "value": 2,
+    "description": "每局结束时观看广告，本局结算金币奖励翻倍。"
+  }
+}

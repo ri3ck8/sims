@@ -1,0 +1,42 @@
+{
+  "workplace_newcomer": {
+    "id": "workplace_newcomer",
+    "name": "职场新人",
+    "baseHealth": 120,
+    "baseAbility": 10,
+    "baseWealth": 50000,
+    "baseFans": 100,
+    "bonusEventCategory": "work",
+    "bonusValue": 0.2
+  },
+  "college_student": {
+    "id": "college_student",
+    "name": "大学生",
+    "baseHealth": 100,
+    "baseAbility": 30,
+    "baseWealth": 100000,
+    "baseFans": 500,
+    "bonusEventCategory": "study",
+    "bonusValue": 0.2
+  },
+  "shop_owner": {
+    "id": "shop_owner",
+    "name": "小店店主",
+    "baseHealth": 100,
+    "baseAbility": 20,
+    "baseWealth": 200000,
+    "baseFans": 300,
+    "bonusEventCategory": "startup",
+    "bonusValue": 0.1
+  },
+  "rookie_streamer": {
+    "id": "rookie_streamer",
+    "name": "新人主播",
+    "baseHealth": 90,
+    "baseAbility": 10,
+    "baseWealth": 100000,
+    "baseFans": 5000,
+    "bonusEventCategory": "traffic",
+    "bonusValue": 0.2
+  }
+}

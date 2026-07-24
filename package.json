@@ -1,0 +1,17 @@
+{
+  "name": "life-sim-cloudfunctions-demo",
+  "private": true,
+  "scripts": {
+    "assets:sync": "node scripts/sync-asset-config.js",
+    "assets:prepare": "node scripts/prepare-remote-assets.js",
+    "check:canvas": "node scripts/check-canvas-scaling.js",
+    "check:package-size": "node scripts/check-minigame-package-size.js",
+    "build:assets": "npm run assets:prepare && npm run check:package-size",
+    "export:config": "node scripts/export-config-from-excel.js",
+    "build:config": "npm run export:config && npm run sync:cloudfunctions",
+    "sync:cloudfunctions": "node scripts/sync-cloudfunctions-common.js"
+  },
+  "dependencies": {
+    "xlsx": "^0.18.5"
+  }
+}

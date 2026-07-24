@@ -1,0 +1,722 @@
+{
+  "strong_body_lv1": {
+    "id": "strong_body_lv1",
+    "talentId": "strong_body",
+    "name": "强健体魄",
+    "level": 1,
+    "unlockCost": 0,
+    "bonusType": "initialHealth",
+    "bonusValue": 0
+  },
+  "strong_body_lv2": {
+    "id": "strong_body_lv2",
+    "talentId": "strong_body",
+    "name": "强健体魄",
+    "level": 2,
+    "unlockCost": 100,
+    "bonusType": "initialHealth",
+    "bonusValue": 0.05
+  },
+  "strong_body_lv3": {
+    "id": "strong_body_lv3",
+    "talentId": "strong_body",
+    "name": "强健体魄",
+    "level": 3,
+    "unlockCost": 200,
+    "bonusType": "initialHealth",
+    "bonusValue": 0.1
+  },
+  "strong_body_lv4": {
+    "id": "strong_body_lv4",
+    "talentId": "strong_body",
+    "name": "强健体魄",
+    "level": 4,
+    "unlockCost": 300,
+    "bonusType": "initialHealth",
+    "bonusValue": 0.15
+  },
+  "strong_body_lv5": {
+    "id": "strong_body_lv5",
+    "talentId": "strong_body",
+    "name": "强健体魄",
+    "level": 5,
+    "unlockCost": 400,
+    "bonusType": "initialHealth",
+    "bonusValue": 0.2
+  },
+  "strong_body_lv6": {
+    "id": "strong_body_lv6",
+    "talentId": "strong_body",
+    "name": "强健体魄",
+    "level": 6,
+    "unlockCost": 500,
+    "bonusType": "initialHealth",
+    "bonusValue": 0.25
+  },
+  "strong_body_lv7": {
+    "id": "strong_body_lv7",
+    "talentId": "strong_body",
+    "name": "强健体魄",
+    "level": 7,
+    "unlockCost": 600,
+    "bonusType": "initialHealth",
+    "bonusValue": 0.3
+  },
+  "strong_body_lv8": {
+    "id": "strong_body_lv8",
+    "talentId": "strong_body",
+    "name": "强健体魄",
+    "level": 8,
+    "unlockCost": 700,
+    "bonusType": "initialHealth",
+    "bonusValue": 0.35
+  },
+  "strong_body_lv9": {
+    "id": "strong_body_lv9",
+    "talentId": "strong_body",
+    "name": "强健体魄",
+    "level": 9,
+    "unlockCost": 800,
+    "bonusType": "initialHealth",
+    "bonusValue": 0.4
+  },
+  "strong_body_lv10": {
+    "id": "strong_body_lv10",
+    "talentId": "strong_body",
+    "name": "强健体魄",
+    "level": 10,
+    "unlockCost": 900,
+    "bonusType": "initialHealth",
+    "bonusValue": 0.45
+  },
+  "wealthy_family_lv1": {
+    "id": "wealthy_family_lv1",
+    "talentId": "wealthy_family",
+    "name": "家境优渥",
+    "level": 1,
+    "unlockCost": 0,
+    "bonusType": "initialWealth",
+    "bonusValue": 0
+  },
+  "wealthy_family_lv2": {
+    "id": "wealthy_family_lv2",
+    "talentId": "wealthy_family",
+    "name": "家境优渥",
+    "level": 2,
+    "unlockCost": 100,
+    "bonusType": "initialWealth",
+    "bonusValue": 0.05
+  },
+  "wealthy_family_lv3": {
+    "id": "wealthy_family_lv3",
+    "talentId": "wealthy_family",
+    "name": "家境优渥",
+    "level": 3,
+    "unlockCost": 200,
+    "bonusType": "initialWealth",
+    "bonusValue": 0.1
+  },
+  "wealthy_family_lv4": {
+    "id": "wealthy_family_lv4",
+    "talentId": "wealthy_family",
+    "name": "家境优渥",
+    "level": 4,
+    "unlockCost": 300,
+    "bonusType": "initialWealth",
+    "bonusValue": 0.15
+  },
+  "wealthy_family_lv5": {
+    "id": "wealthy_family_lv5",
+    "talentId": "wealthy_family",
+    "name": "家境优渥",
+    "level": 5,
+    "unlockCost": 400,
+    "bonusType": "initialWealth",
+    "bonusValue": 0.2
+  },
+  "wealthy_family_lv6": {
+    "id": "wealthy_family_lv6",
+    "talentId": "wealthy_family",
+    "name": "家境优渥",
+    "level": 6,
+    "unlockCost": 500,
+    "bonusType": "initialWealth",
+    "bonusValue": 0.25
+  },
+  "wealthy_family_lv7": {
+    "id": "wealthy_family_lv7",
+    "talentId": "wealthy_family",
+    "name": "家境优渥",
+    "level": 7,
+    "unlockCost": 600,
+    "bonusType": "initialWealth",
+    "bonusValue": 0.3
+  },
+  "wealthy_family_lv8": {
+    "id": "wealthy_family_lv8",
+    "talentId": "wealthy_family",
+    "name": "家境优渥",
+    "level": 8,
+    "unlockCost": 700,
+    "bonusType": "initialWealth",
+    "bonusValue": 0.35
+  },
+  "wealthy_family_lv9": {
+    "id": "wealthy_family_lv9",
+    "talentId": "wealthy_family",
+    "name": "家境优渥",
+    "level": 9,
+    "unlockCost": 800,
+    "bonusType": "initialWealth",
+    "bonusValue": 0.4
+  },
+  "wealthy_family_lv10": {
+    "id": "wealthy_family_lv10",
+    "talentId": "wealthy_family",
+    "name": "家境优渥",
+    "level": 10,
+    "unlockCost": 900,
+    "bonusType": "initialWealth",
+    "bonusValue": 0.45
+  },
+  "gifted_mind_lv1": {
+    "id": "gifted_mind_lv1",
+    "talentId": "gifted_mind",
+    "name": "天资聪颖",
+    "level": 1,
+    "unlockCost": 0,
+    "bonusType": "initialAbility",
+    "bonusValue": 0
+  },
+  "gifted_mind_lv2": {
+    "id": "gifted_mind_lv2",
+    "talentId": "gifted_mind",
+    "name": "天资聪颖",
+    "level": 2,
+    "unlockCost": 100,
+    "bonusType": "initialAbility",
+    "bonusValue": 0.05
+  },
+  "gifted_mind_lv3": {
+    "id": "gifted_mind_lv3",
+    "talentId": "gifted_mind",
+    "name": "天资聪颖",
+    "level": 3,
+    "unlockCost": 200,
+    "bonusType": "initialAbility",
+    "bonusValue": 0.1
+  },
+  "gifted_mind_lv4": {
+    "id": "gifted_mind_lv4",
+    "talentId": "gifted_mind",
+    "name": "天资聪颖",
+    "level": 4,
+    "unlockCost": 300,
+    "bonusType": "initialAbility",
+    "bonusValue": 0.15
+  },
+  "gifted_mind_lv5": {
+    "id": "gifted_mind_lv5",
+    "talentId": "gifted_mind",
+    "name": "天资聪颖",
+    "level": 5,
+    "unlockCost": 400,
+    "bonusType": "initialAbility",
+    "bonusValue": 0.2
+  },
+  "gifted_mind_lv6": {
+    "id": "gifted_mind_lv6",
+    "talentId": "gifted_mind",
+    "name": "天资聪颖",
+    "level": 6,
+    "unlockCost": 500,
+    "bonusType": "initialAbility",
+    "bonusValue": 0.25
+  },
+  "gifted_mind_lv7": {
+    "id": "gifted_mind_lv7",
+    "talentId": "gifted_mind",
+    "name": "天资聪颖",
+    "level": 7,
+    "unlockCost": 600,
+    "bonusType": "initialAbility",
+    "bonusValue": 0.3
+  },
+  "gifted_mind_lv8": {
+    "id": "gifted_mind_lv8",
+    "talentId": "gifted_mind",
+    "name": "天资聪颖",
+    "level": 8,
+    "unlockCost": 700,
+    "bonusType": "initialAbility",
+    "bonusValue": 0.35
+  },
+  "gifted_mind_lv9": {
+    "id": "gifted_mind_lv9",
+    "talentId": "gifted_mind",
+    "name": "天资聪颖",
+    "level": 9,
+    "unlockCost": 800,
+    "bonusType": "initialAbility",
+    "bonusValue": 0.4
+  },
+  "gifted_mind_lv10": {
+    "id": "gifted_mind_lv10",
+    "talentId": "gifted_mind",
+    "name": "天资聪颖",
+    "level": 10,
+    "unlockCost": 900,
+    "bonusType": "initialAbility",
+    "bonusValue": 0.45
+  },
+  "born_traffic_lv1": {
+    "id": "born_traffic_lv1",
+    "talentId": "born_traffic",
+    "name": "自带流量",
+    "level": 1,
+    "unlockCost": 0,
+    "bonusType": "initialFans",
+    "bonusValue": 0
+  },
+  "born_traffic_lv2": {
+    "id": "born_traffic_lv2",
+    "talentId": "born_traffic",
+    "name": "自带流量",
+    "level": 2,
+    "unlockCost": 100,
+    "bonusType": "initialFans",
+    "bonusValue": 0.05
+  },
+  "born_traffic_lv3": {
+    "id": "born_traffic_lv3",
+    "talentId": "born_traffic",
+    "name": "自带流量",
+    "level": 3,
+    "unlockCost": 200,
+    "bonusType": "initialFans",
+    "bonusValue": 0.1
+  },
+  "born_traffic_lv4": {
+    "id": "born_traffic_lv4",
+    "talentId": "born_traffic",
+    "name": "自带流量",
+    "level": 4,
+    "unlockCost": 300,
+    "bonusType": "initialFans",
+    "bonusValue": 0.15
+  },
+  "born_traffic_lv5": {
+    "id": "born_traffic_lv5",
+    "talentId": "born_traffic",
+    "name": "自带流量",
+    "level": 5,
+    "unlockCost": 400,
+    "bonusType": "initialFans",
+    "bonusValue": 0.2
+  },
+  "born_traffic_lv6": {
+    "id": "born_traffic_lv6",
+    "talentId": "born_traffic",
+    "name": "自带流量",
+    "level": 6,
+    "unlockCost": 500,
+    "bonusType": "initialFans",
+    "bonusValue": 0.25
+  },
+  "born_traffic_lv7": {
+    "id": "born_traffic_lv7",
+    "talentId": "born_traffic",
+    "name": "自带流量",
+    "level": 7,
+    "unlockCost": 600,
+    "bonusType": "initialFans",
+    "bonusValue": 0.3
+  },
+  "born_traffic_lv8": {
+    "id": "born_traffic_lv8",
+    "talentId": "born_traffic",
+    "name": "自带流量",
+    "level": 8,
+    "unlockCost": 700,
+    "bonusType": "initialFans",
+    "bonusValue": 0.35
+  },
+  "born_traffic_lv9": {
+    "id": "born_traffic_lv9",
+    "talentId": "born_traffic",
+    "name": "自带流量",
+    "level": 9,
+    "unlockCost": 800,
+    "bonusType": "initialFans",
+    "bonusValue": 0.4
+  },
+  "born_traffic_lv10": {
+    "id": "born_traffic_lv10",
+    "talentId": "born_traffic",
+    "name": "自带流量",
+    "level": 10,
+    "unlockCost": 900,
+    "bonusType": "initialFans",
+    "bonusValue": 0.45
+  },
+  "workaholic_lv1": {
+    "id": "workaholic_lv1",
+    "talentId": "workaholic",
+    "name": "工作狂",
+    "level": 1,
+    "unlockCost": 0,
+    "bonusEventCategory": "work",
+    "bonusValue": 0
+  },
+  "workaholic_lv2": {
+    "id": "workaholic_lv2",
+    "talentId": "workaholic",
+    "name": "工作狂",
+    "level": 2,
+    "unlockCost": 100,
+    "bonusEventCategory": "work",
+    "bonusValue": 0.05
+  },
+  "workaholic_lv3": {
+    "id": "workaholic_lv3",
+    "talentId": "workaholic",
+    "name": "工作狂",
+    "level": 3,
+    "unlockCost": 200,
+    "bonusEventCategory": "work",
+    "bonusValue": 0.1
+  },
+  "workaholic_lv4": {
+    "id": "workaholic_lv4",
+    "talentId": "workaholic",
+    "name": "工作狂",
+    "level": 4,
+    "unlockCost": 300,
+    "bonusEventCategory": "work",
+    "bonusValue": 0.15
+  },
+  "workaholic_lv5": {
+    "id": "workaholic_lv5",
+    "talentId": "workaholic",
+    "name": "工作狂",
+    "level": 5,
+    "unlockCost": 400,
+    "bonusEventCategory": "work",
+    "bonusValue": 0.2
+  },
+  "workaholic_lv6": {
+    "id": "workaholic_lv6",
+    "talentId": "workaholic",
+    "name": "工作狂",
+    "level": 6,
+    "unlockCost": 500,
+    "bonusEventCategory": "work",
+    "bonusValue": 0.25
+  },
+  "workaholic_lv7": {
+    "id": "workaholic_lv7",
+    "talentId": "workaholic",
+    "name": "工作狂",
+    "level": 7,
+    "unlockCost": 600,
+    "bonusEventCategory": "work",
+    "bonusValue": 0.3
+  },
+  "workaholic_lv8": {
+    "id": "workaholic_lv8",
+    "talentId": "workaholic",
+    "name": "工作狂",
+    "level": 8,
+    "unlockCost": 700,
+    "bonusEventCategory": "work",
+    "bonusValue": 0.35
+  },
+  "workaholic_lv9": {
+    "id": "workaholic_lv9",
+    "talentId": "workaholic",
+    "name": "工作狂",
+    "level": 9,
+    "unlockCost": 800,
+    "bonusEventCategory": "work",
+    "bonusValue": 0.4
+  },
+  "workaholic_lv10": {
+    "id": "workaholic_lv10",
+    "talentId": "workaholic",
+    "name": "工作狂",
+    "level": 10,
+    "unlockCost": 900,
+    "bonusEventCategory": "work",
+    "bonusValue": 0.45
+  },
+  "startup_genius_lv1": {
+    "id": "startup_genius_lv1",
+    "talentId": "startup_genius",
+    "name": "创业天才",
+    "level": 1,
+    "unlockCost": 0,
+    "bonusType": "startupSuccessRate",
+    "bonusValue": 0
+  },
+  "startup_genius_lv2": {
+    "id": "startup_genius_lv2",
+    "talentId": "startup_genius",
+    "name": "创业天才",
+    "level": 2,
+    "unlockCost": 100,
+    "bonusType": "startupSuccessRate",
+    "bonusValue": 0.05
+  },
+  "startup_genius_lv3": {
+    "id": "startup_genius_lv3",
+    "talentId": "startup_genius",
+    "name": "创业天才",
+    "level": 3,
+    "unlockCost": 200,
+    "bonusType": "startupSuccessRate",
+    "bonusValue": 0.1
+  },
+  "startup_genius_lv4": {
+    "id": "startup_genius_lv4",
+    "talentId": "startup_genius",
+    "name": "创业天才",
+    "level": 4,
+    "unlockCost": 300,
+    "bonusType": "startupSuccessRate",
+    "bonusValue": 0.15
+  },
+  "startup_genius_lv5": {
+    "id": "startup_genius_lv5",
+    "talentId": "startup_genius",
+    "name": "创业天才",
+    "level": 5,
+    "unlockCost": 400,
+    "bonusType": "startupSuccessRate",
+    "bonusValue": 0.2
+  },
+  "startup_genius_lv6": {
+    "id": "startup_genius_lv6",
+    "talentId": "startup_genius",
+    "name": "创业天才",
+    "level": 6,
+    "unlockCost": 500,
+    "bonusType": "startupSuccessRate",
+    "bonusValue": 0.25
+  },
+  "startup_genius_lv7": {
+    "id": "startup_genius_lv7",
+    "talentId": "startup_genius",
+    "name": "创业天才",
+    "level": 7,
+    "unlockCost": 600,
+    "bonusType": "startupSuccessRate",
+    "bonusValue": 0.3
+  },
+  "startup_genius_lv8": {
+    "id": "startup_genius_lv8",
+    "talentId": "startup_genius",
+    "name": "创业天才",
+    "level": 8,
+    "unlockCost": 700,
+    "bonusType": "startupSuccessRate",
+    "bonusValue": 0.35
+  },
+  "startup_genius_lv9": {
+    "id": "startup_genius_lv9",
+    "talentId": "startup_genius",
+    "name": "创业天才",
+    "level": 9,
+    "unlockCost": 800,
+    "bonusType": "startupSuccessRate",
+    "bonusValue": 0.4
+  },
+  "startup_genius_lv10": {
+    "id": "startup_genius_lv10",
+    "talentId": "startup_genius",
+    "name": "创业天才",
+    "level": 10,
+    "unlockCost": 900,
+    "bonusType": "startupSuccessRate",
+    "bonusValue": 0.45
+  },
+  "investment_master_lv1": {
+    "id": "investment_master_lv1",
+    "talentId": "investment_master",
+    "name": "投资高手",
+    "level": 1,
+    "unlockCost": 0,
+    "bonusType": "investmentIncomeRate",
+    "bonusValue": 0
+  },
+  "investment_master_lv2": {
+    "id": "investment_master_lv2",
+    "talentId": "investment_master",
+    "name": "投资高手",
+    "level": 2,
+    "unlockCost": 100,
+    "bonusType": "investmentIncomeRate",
+    "bonusValue": 0.05
+  },
+  "investment_master_lv3": {
+    "id": "investment_master_lv3",
+    "talentId": "investment_master",
+    "name": "投资高手",
+    "level": 3,
+    "unlockCost": 200,
+    "bonusType": "investmentIncomeRate",
+    "bonusValue": 0.1
+  },
+  "investment_master_lv4": {
+    "id": "investment_master_lv4",
+    "talentId": "investment_master",
+    "name": "投资高手",
+    "level": 4,
+    "unlockCost": 300,
+    "bonusType": "investmentIncomeRate",
+    "bonusValue": 0.15
+  },
+  "investment_master_lv5": {
+    "id": "investment_master_lv5",
+    "talentId": "investment_master",
+    "name": "投资高手",
+    "level": 5,
+    "unlockCost": 400,
+    "bonusType": "investmentIncomeRate",
+    "bonusValue": 0.2
+  },
+  "investment_master_lv6": {
+    "id": "investment_master_lv6",
+    "talentId": "investment_master",
+    "name": "投资高手",
+    "level": 6,
+    "unlockCost": 500,
+    "bonusType": "investmentIncomeRate",
+    "bonusValue": 0.25
+  },
+  "investment_master_lv7": {
+    "id": "investment_master_lv7",
+    "talentId": "investment_master",
+    "name": "投资高手",
+    "level": 7,
+    "unlockCost": 600,
+    "bonusType": "investmentIncomeRate",
+    "bonusValue": 0.3
+  },
+  "investment_master_lv8": {
+    "id": "investment_master_lv8",
+    "talentId": "investment_master",
+    "name": "投资高手",
+    "level": 8,
+    "unlockCost": 700,
+    "bonusType": "investmentIncomeRate",
+    "bonusValue": 0.35
+  },
+  "investment_master_lv9": {
+    "id": "investment_master_lv9",
+    "talentId": "investment_master",
+    "name": "投资高手",
+    "level": 9,
+    "unlockCost": 800,
+    "bonusType": "investmentIncomeRate",
+    "bonusValue": 0.4
+  },
+  "investment_master_lv10": {
+    "id": "investment_master_lv10",
+    "talentId": "investment_master",
+    "name": "投资高手",
+    "level": 10,
+    "unlockCost": 900,
+    "bonusType": "investmentIncomeRate",
+    "bonusValue": 0.45
+  },
+  "internet_sense_lv1": {
+    "id": "internet_sense_lv1",
+    "talentId": "internet_sense",
+    "name": "网感达人",
+    "level": 1,
+    "unlockCost": 0,
+    "bonusType": "fansGrowthRate",
+    "bonusValue": 0
+  },
+  "internet_sense_lv2": {
+    "id": "internet_sense_lv2",
+    "talentId": "internet_sense",
+    "name": "网感达人",
+    "level": 2,
+    "unlockCost": 100,
+    "bonusType": "fansGrowthRate",
+    "bonusValue": 0.05
+  },
+  "internet_sense_lv3": {
+    "id": "internet_sense_lv3",
+    "talentId": "internet_sense",
+    "name": "网感达人",
+    "level": 3,
+    "unlockCost": 200,
+    "bonusType": "fansGrowthRate",
+    "bonusValue": 0.1
+  },
+  "internet_sense_lv4": {
+    "id": "internet_sense_lv4",
+    "talentId": "internet_sense",
+    "name": "网感达人",
+    "level": 4,
+    "unlockCost": 300,
+    "bonusType": "fansGrowthRate",
+    "bonusValue": 0.15
+  },
+  "internet_sense_lv5": {
+    "id": "internet_sense_lv5",
+    "talentId": "internet_sense",
+    "name": "网感达人",
+    "level": 5,
+    "unlockCost": 400,
+    "bonusType": "fansGrowthRate",
+    "bonusValue": 0.2
+  },
+  "internet_sense_lv6": {
+    "id": "internet_sense_lv6",
+    "talentId": "internet_sense",
+    "name": "网感达人",
+    "level": 6,
+    "unlockCost": 500,
+    "bonusType": "fansGrowthRate",
+    "bonusValue": 0.25
+  },
+  "internet_sense_lv7": {
+    "id": "internet_sense_lv7",
+    "talentId": "internet_sense",
+    "name": "网感达人",
+    "level": 7,
+    "unlockCost": 600,
+    "bonusType": "fansGrowthRate",
+    "bonusValue": 0.3
+  },
+  "internet_sense_lv8": {
+    "id": "internet_sense_lv8",
+    "talentId": "internet_sense",
+    "name": "网感达人",
+    "level": 8,
+    "unlockCost": 700,
+    "bonusType": "fansGrowthRate",
+    "bonusValue": 0.35
+  },
+  "internet_sense_lv9": {
+    "id": "internet_sense_lv9",
+    "talentId": "internet_sense",
+    "name": "网感达人",
+    "level": 9,
+    "unlockCost": 800,
+    "bonusType": "fansGrowthRate",
+    "bonusValue": 0.4
+  },
+  "internet_sense_lv10": {
+    "id": "internet_sense_lv10",
+    "talentId": "internet_sense",
+    "name": "网感达人",
+    "level": 10,
+    "unlockCost": 900,
+    "bonusType": "fansGrowthRate",
+    "bonusValue": 0.45
+  }
+}

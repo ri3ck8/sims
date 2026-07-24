@@ -1,0 +1,17 @@
+.idea/
+.codex-xlsx-work/
+node_modules/
+cloudfunctions/*/node_modules/
+project.private.config.json
+dist/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.secret.*
+*.local.*
